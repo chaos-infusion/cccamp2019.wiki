@@ -2,6 +2,7 @@
 
  - [ ] (1..2)x8L heaters (#1)
 ![image](https://user-images.githubusercontent.com/111600/59172656-91699500-8b49-11e9-8056-1b108d84d500.png)
+
  - [ ] 1x4L heater (#1)
 ![image](https://user-images.githubusercontent.com/111600/59172638-79921100-8b49-11e9-85f4-375cd0fd03b0.png)
  - [ ] cleaning utensils
@@ -18,6 +19,12 @@
  - [ ] bowl for tea leafs fitting the scale
  - [ ] towels
  - [ ] funnel (for filling iced tea into bottles)
+ - [ ] water filter - reverse osmosis
+![image](https://user-images.githubusercontent.com/111600/61187819-bdab9080-a676-11e9-84ea-ccb4bdcf5aad.png)
+
+ - [ ] tea cups
+![image](https://user-images.githubusercontent.com/111600/61187827-e0d64000-a676-11e9-9e4b-0d0df7b09b0a.png)
+
 
 # Teas
  - [ ] green
